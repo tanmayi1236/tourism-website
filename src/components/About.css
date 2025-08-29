@@ -1,0 +1,24 @@
+.image-box {
+  width: 150px; /* Set the width of the square box */
+  height: 150px; /* Set the height of the square box */
+  overflow: hidden; /* Hide overflowing content */
+  border-radius: 10px; /* Add border-radius for rounded corners */
+  margin: 10px; /* Add margin for spacing between image boxes */
+}
+
+.small-image {
+  width: 100%; /* Make the image fill the entire square box */
+  height: 100%; /* Make the image fill the entire square box */
+  object-fit: cover; /* Maintain aspect ratio and cover the entire box */
+}
+.place-link {
+  text-decoration: none; /* Remove underline from links */
+  color: #333; /* Set link color */
+}
+
+.place-name {
+  font-family: 'Your-Stylish-Font', sans-serif; /* Replace 'Your-Stylish-Font' with your preferred font */
+  font-size: 18px; /* Adjust font size as needed */
+  margin-top: 8px; /* Add space between image and place name */
+  color: #007bff; /* Set place name color */
+}

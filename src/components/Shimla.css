@@ -1,0 +1,43 @@
+.shimla-container {
+  text-align: center;
+  margin: 20px;
+  background-color: #f5d6fc; /* Light purple background */
+  padding: 20px;
+}
+
+.shimla-heading {
+  font-family: 'Arial', sans-serif;
+  color: #9a26e7; /* Purple color for heading */
+  font-size: 40px;
+}
+
+.shimla-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.shimla-content img {
+  height: 370px;
+  width: 600px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.shimla-info {
+  margin-top: 20px;
+}
+
+.shimla-subheading {
+  color: #9a26e7; /* Purple color for subheadings */
+  background-color: #f0dbfc; /* Lighter purple background for subheadings */
+  padding: 8px;
+  border-radius: 6px;
+  margin-bottom: 5px;
+}
+
+.shimla-info-detail {
+  color: #333;
+}

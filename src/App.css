@@ -1,0 +1,41 @@
+.App {
+  text-align: center;
+  padding: 20px;
+}
+
+nav {
+  background-color:#0000FF;
+  color:white;
+  overflow: hidden;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+li {
+  margin: 0 10px;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+.nav1{
+  background-color:#0000FF;
+  
+}
+.f{
+  position:relative;
+  background-color:#0000FF ;
+  text-align:center;
+  color:white;
+  width:100%;
+}

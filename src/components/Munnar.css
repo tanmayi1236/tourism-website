@@ -1,0 +1,40 @@
+.munnar-container {
+  text-align: center;
+  margin: 20px;
+  background-color: #f3eaff; /* Light purple background color */
+  padding: 20px;
+}
+
+.munnar-heading {
+  font-size: 40px;
+  color: #9a26e7; /* Purple color for heading text */
+}
+
+.munnar-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.munnar-content img {
+  max-width: 100%;
+  height: auto;
+  margin-top: 20px;
+}
+
+.munnar-info {
+  margin-top: 20px;
+}
+
+.munnar-subheading {
+  color: #9a26e7; /* Purple color for subheadings */
+  background-color: #f3eaff; /* Light purple background for subheadings */
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.munnar-info-text {
+  color: #333; /* Dark gray color for text */
+}
+

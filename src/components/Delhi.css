@@ -1,0 +1,47 @@
+.city-container {
+  text-align: center;
+  margin: 20px;
+  padding: 20px;
+  background-color: #fffd88; /* Light gray background */
+}
+
+.city-heading {
+  font-family: 'Roboto', sans-serif;
+  color: #500f03; /* Dark blue color for heading text */
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.city-content {
+  display: flex;
+  flex-direction: column; /* Align content in a column */
+  align-items: center;
+  margin-top: 20px;
+}
+
+.city-image {
+  height: auto; /* Make the image responsive within its container */
+  max-width: 100%;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.city-info {
+  margin-top: 20px;
+  text-align: center; /* Align info to the center */
+}
+
+.city-info h3 {
+  color: #b34708; /* Dark blue color for info headings */
+  margin-bottom: 10px;
+}
+
+.city-info p {
+  color: #0c0000; /* Dark gray color for paragraphs */
+}
+
+.city-info span {
+  color: #0c0000; /* Gray color for span elements */
+  display: block; /* Make spans a block element for centering */
+  margin: 0 auto; /* Center spans */
+}

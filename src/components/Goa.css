@@ -1,0 +1,41 @@
+.goa-container {
+  text-align: center;
+  margin: 20px;
+  background-color: #FFE6FF; /* Lighter shade of #FF33C5 */
+  padding: 20px;
+}
+
+.goa-heading {
+  font-family: 'Roboto', sans-serif;
+  color: #FF33C5;
+}
+
+.goa-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.goa-content img {
+  max-width: 100%;
+  height: auto;
+  margin-top: 20px;
+}
+
+.goa-info {
+  margin-top: 20px;
+}
+
+.goa-info h3 {
+  color: #FF33C5;
+}
+
+.goa-info span {
+  color: #333;
+}
+
+.goa-info h4 {
+  color: #333;
+  margin-top: 5px;
+}

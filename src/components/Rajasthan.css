@@ -1,0 +1,51 @@
+.rajasthan-container {
+  text-align: center;
+  margin: 20px;
+  padding: 20px;
+  background-color: #fedcbd; /* Light orange background */
+}
+
+.rajasthan-heading {
+  font-family: 'Roboto', sans-serif;
+  color: #d23c48; /* Dark red color for heading text */
+}
+
+.rajasthan-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.rajasthan-image {
+  height: 400px;
+  width: 600px;
+  
+  border-radius: 8px;
+  margin-left: 20px;
+}
+
+.rajasthan-paragraph {
+  color: #333;
+}
+
+.rajasthan-info {
+  margin-top: 20px;
+}
+
+.rajasthan-subheading {
+  color: #d23c48; /* Dark red color for subheadings */
+  background-color: #ffe4c4; /* Light orange background for subheadings */
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.rajasthan-detail {
+  color: #333;
+  margin-top: 5px;
+}
+
+.rajasthan-detail span {
+  color: #d23c48; /* Dark red color for span elements */
+}
+
+/* Add any additional styling as needed */

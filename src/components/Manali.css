@@ -1,0 +1,23 @@
+/* Manali.css */
+
+.manali-container {
+  text-align: center;
+  margin: 20px;
+  background-color: #f9d3dc; /* Lighter shade of pink */
+  padding: 20px;
+}
+
+.manali-heading {
+  font-size: 40px;
+  color: #e75480; /* Dark pink color for heading text */
+}
+
+.manali-paragraph {
+  color: #333; /* Dark gray color for paragraphs */
+}
+
+.manali-subheading {
+  font-size: 18px;
+  color: #e75480; /* Dark pink color for subheadings */
+  margin-bottom: 10px;
+}

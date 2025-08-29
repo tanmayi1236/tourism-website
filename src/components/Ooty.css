@@ -1,0 +1,41 @@
+.ooty-container {
+  text-align: center;
+  margin: 20px;
+  background-color: #b5f0ab; /* Light teal background color */
+  padding: 20px; /* Add padding for better visibility of content */
+}
+
+.ooty-heading {
+  font-family: 'Arial', sans-serif;
+  color: #01595f; /* Dark teal color for heading */
+}
+
+.ooty-description {
+  font-family: 'Georgia', serif;
+  color: #050000; /* Dark brown color for description */
+  margin-bottom: 20px;
+}
+
+.ooty-image {
+  width: 100%; /* Make the image responsive within its container */
+  max-width: 600px; /* Limit the maximum width of the image */
+  border-radius: 10px; /* Add a slight border radius for a rounded appearance */
+}
+
+.ooty-details {
+  text-align: center; /* Center align the information */
+  margin-top: 20px;
+}
+
+h3 {
+  font-family: 'Roboto', sans-serif;
+  color: #06313b; /* Dark teal color for subheadings */
+  margin-bottom: 10px;
+  text-align: center; /* Center align the subheadings */
+}
+
+h3 span {
+  color: #050000; /* Dark green color for span within subheadings */
+  display: block; /* Display spans as block to center align */
+  margin-top: 5px; /* Add some margin for better spacing */
+}

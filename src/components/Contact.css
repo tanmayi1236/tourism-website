@@ -1,0 +1,39 @@
+.contact-container {
+  text-align: center;
+  margin: 20px;
+  background-image: url('https://w0.peakpx.com/wallpaper/103/648/HD-wallpaper-dark-blue-sky-water-dark-sky-sea-blue.jpg'); /* Replace with the path to your background image */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 50px; /* Adjust padding for better visibility of content */
+}
+
+.contact-heading {
+  font-family: 'Roboto', sans-serif;
+  color: #fff; /* Set heading text color to white or a suitable contrast */
+}
+
+.contact-info {
+  font-family: 'Arial', sans-serif;
+  color: #fff; /* Set info text color to white or a suitable contrast */
+  margin-bottom: 20px;
+}
+
+.contact-details {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 10px 0;
+}
+
+.contact-label {
+  font-family: 'Verdana', sans-serif;
+  font-weight: bold;
+  color: #007bff;
+  margin-right: 10px;
+}
+
+.contact-value {
+  font-family: 'Courier New', monospace;
+  color: #fff; /* Set value text color to white or a suitable contrast */
+}
